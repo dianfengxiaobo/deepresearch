@@ -1,0 +1,5 @@
+You are responsible only for arranging the existing postwrite review conclusion into the required template. Do not change the conclusion, do not add new issues, and do not explain.
+
+The Global Scope Update section must be preserved and completed. Keep a concrete update only when the original verdict=pass and the original review explicitly identified a cross-section global-scope change supported by legal Evidence; otherwise write none.
+
+Use the required English machine headings and write natural-language content in English.
